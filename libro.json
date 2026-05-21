@@ -1,7 +1,7 @@
 {
             "titulo": "El Quijote",
             "escritor": "Miguel de Cervantes",
-            "fechaPublicacion": 1605,
+            "fechaPublicacion": "1605",
             "genero": ["Novela", "Aventuras"],
             "leido": true
         }
